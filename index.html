@@ -186,6 +186,18 @@
   .rs .l{font-size:12.5px; color:var(--ink-faint); margin-top:3px;}
   .places{margin-top:26px; color:var(--ink-dim); font-size:15px;}
 
+  /* ── Presse ─────────────────────────────────────── */
+  /* ✅ NEU (2026-12-18): Bericht im Westfalen-Blatt als Beleg direkt nach dem
+     Startbereich. Nur Text und Link, kein Pressefoto (Rechte beim Fotografen). */
+  .press{display:block; text-decoration:none; color:inherit; margin-top:18px;
+    background:var(--indigo-800); border:1px solid var(--line); border-left:4px solid var(--teal-500);
+    border-radius:14px; padding:24px 28px; transition:border-color .15s ease, transform .15s ease;}
+  .press:hover{border-color:rgba(20,184,166,0.5); border-left-color:var(--teal-300); transform:translateY(-1px);}
+  .press-src{display:block; font-size:13px; font-weight:600; letter-spacing:.04em; text-transform:uppercase; color:var(--ink-faint);}
+  .press-h{display:block; margin-top:8px; font-family:'Space Grotesk', sans-serif; font-weight:600; font-size:clamp(19px, 2.6vw, 23px); line-height:1.25; color:#fff; text-wrap:balance;}
+  .press-q{display:block; margin-top:12px; color:var(--ink-dim); font-size:15px; font-style:italic; max-width:680px;}
+  .press-more{display:inline-block; margin-top:14px; font-size:14.5px; font-weight:600; color:var(--teal-300);}
+
   /* ── Download nach dem Funktionsteil ────────────── */
   /* ✅ NEU (2026-11-11): zweiter Download-Block direkt nach Funktionen und
      Region – wer bis hier gelesen hat, soll nicht zurückscrollen müssen. */
@@ -403,6 +415,17 @@
     </div>
   </div>
 </div>
+
+<section id="presse" aria-labelledby="presse-h">
+  <h2 id="presse-h">Aus der Presse</h2>
+  <a class="press" href="https://www.westfalen-blatt.de/owl/kreis-minden-luebbecke/rahden/erlebnisradar-veranstaltungsapp-region-rahden-3735350"
+     rel="noopener" target="_blank">
+    <span class="press-src">Westfalen-Blatt · Dezember 2026</span>
+    <span class="press-h">Über 35.000 Veranstaltungen auf einen Klick: Rahdener entwickelt „ErlebnisRadar“</span>
+    <span class="press-q">„Wir haben in unserer Region richtig viele schöne Events, kleine Events, die komplett unter dem Radar laufen.“</span>
+    <span class="press-more">Zum Artikel auf westfalen-blatt.de →</span>
+  </a>
+</section>
 
 <section id="region">
   <h2>Von Rahden bis Paderborn</h2>
