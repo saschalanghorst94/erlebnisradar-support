@@ -840,7 +840,11 @@
   send(hit);
   document.addEventListener("click", function (e) {
     var a = e.target.closest && e.target.closest("[data-count]");
-    if (a) send({ c: a.getAttribute("data-count") });
+    if (!a) return;
+    // Kanal nur aus dem Speicher der offenen Seite (hit.r), nichts im Browser abgelegt.
+    var click = { c: a.getAttribute("data-count") };
+    if (hit.r) click.r = hit.r;
+    send(click);
   }, true);
 })();
 </script>
